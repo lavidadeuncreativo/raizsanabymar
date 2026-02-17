@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mariana Flores · Nutrición & Fuerza | Link in Bio</title>
+    <meta name="description"
+        content="Recursos gratis de nutrición y entrenamiento, rutina 7 días, y consulta 1:1 using the RAIIZ Sana™ method.">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Mariana Flores · Nutrición & Fuerza | Link in Bio">
+    <meta property="og:description"
+        content="Recursos gratis de nutrición y entrenamiento, rutina 7 días, y consulta 1:1.">
+    <meta property="og:image" content="assets/og-image.jpg"> <!-- Placeholder -->
+    <meta property="og:type" content="website">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- Header / Hero -->
+        <header class="hero">
+            <div class="editorial-bg-text">RAÍZ SANA</div>
+
+            <div class="hero-card">
+                <div class="avatar-container">
+                    <!-- Placeholder avatar for now, will replace with real image URL later if provided or keep placeholder -->
+                    <img src="https://ui-avatars.com/api/?name=Mariana+Flores&background=F4C2C2&color=2C2C2A&size=256"
+                        alt="Mariana Flores" class="avatar">
+                </div>
+
+                <h1 class="hero-name">Mariana Flores</h1>
+                <p class="hero-subtitle">Nutrición & Fuerza · Raíz Sana™</p>
+                <p class="hero-microcopy">Te ayudo a mejorar tu alimentación, bajar de peso, y mantenerte fuerte y
+                    saludable.</p>
+
+                <div class="hero-pill">Empieza con mis recursos gratis ↓</div>
+            </div>
+        </header>
+
+        <!-- Social Icons -->
+        <div> <!-- Wrapper for spacing control -->
+            <div class="social-links">
+                <a href="https://instagram.com/raizsanabymar" target="_blank" class="social-btn" aria-label="Instagram">
+                    <i data-lucide="instagram" stroke-width="1.5"></i>
+                </a>
+                <a href="https://tiktok.com/@raizsanabymar" target="_blank" class="social-btn" aria-label="TikTok">
+                    <!-- Using a generic video icon as fallback if specific icon isn't ideal, but Lucide has 'monitor-play' or similar. 
+                          Ideally SVG path for TikTok. Let's stick to standard Lucide icons for consistency first.
+                          Wait, Lucide might not have tiktok. I'll use standard feather icons names that map well. 
+                          Let's use 'music-2' as placeholder or just 'video'. 
+                          Actually, I will use an SVG for TikTok to be professional. -->
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" />
+                    </svg>
+                </a>
+                <a href="https://youtube.com/@raizsanabymar" target="_blank" class="social-btn" aria-label="YouTube">
+                    <i data-lucide="youtube" stroke-width="1.5"></i>
+                </a>
+            </div>
+            <p class="social-label">Sígueme aquí</p>
+        </div>
+
+        <!-- Buttons Section -->
+        <section class="buttons-list">
+
+            <!-- Button 1: Recetas (Primary Main) -->
+            <button class="btn-card btn-primary" onclick="window.openModal('modal-recetas')">
+                <div class="btn-icon-wrapper">
+                    <i data-lucide="chef-hat" stroke-width="1.5"></i>
+                </div>
+                <div class="btn-content">
+                    <span class="btn-title">GRATIS · PDF 100 Recetas Fit</span>
+                    <span class="btn-subtitle">Recetas rápidas, ingredientes simples, vida real.</span>
+                </div>
+                <div class="btn-arrow"><i data-lucide="chevron-right" size="18"></i></div>
+            </button>
+
+            <!-- Button 2: Rutina (Primary Alt) -->
+            <button class="btn-card btn-primary-alt" onclick="window.openModal('modal-rutina')">
+                <div class="btn-icon-wrapper">
+                    <i data-lucide="zap" stroke-width="1.5"></i>
+                </div>
+                <div class="btn-content">
+                    <span class="btn-title">GRATIS · Rutina quema grasa 7 días</span>
+                    <span class="btn-subtitle">7 días, entrenos cortos, ideal para retomar.</span>
+                </div>
+                <div class="btn-arrow"><i data-lucide="chevron-right" size="18"></i></div>
+            </button>
+
+            <!-- Button 3: Consulta (Primary Dark/Conversion) -->
+            <button class="btn-card btn-primary" onclick="window.openSection('section-consulta')">
+                <!-- Reusing primary style for strong CTA -->
+                <div class="btn-icon-wrapper">
+                    <i data-lucide="heart-handshake" stroke-width="1.5"></i>
+                </div>
+                <div class="btn-content">
+                    <span class="btn-title">Consulta 1:1 <span class="badge-pill">Cupos limitados</span></span>
+                    <span class="btn-subtitle">Te ayudo a comer más saludable y tener una vida más activa.</span>
+                </div>
+                <div class="btn-arrow"><i data-lucide="chevron-right" size="18"></i></div>
+            </button>
+
+            <!-- Button 4: Podcast (Secondary) -->
+            <button class="btn-card btn-secondary" onclick="window.openSection('section-podcast')">
+                <div class="btn-icon-wrapper">
+                    <i data-lucide="mic" stroke-width="1.5"></i>
+                </div>
+                <div class="btn-content">
+                    <span class="btn-title">Podcast que recomiendo</span>
+                    <span class="btn-subtitle">Episodios que sí suman (nutrición, hábitos, mentalidad).</span>
+                </div>
+                <div class="btn-arrow"><i data-lucide="chevron-right" size="18"></i></div>
+            </button>
+
+            <!-- Button 5: Libros (Secondary) -->
+            <button class="btn-card btn-secondary" onclick="window.openSection('section-libros')">
+                <div class="btn-icon-wrapper">
+                    <i data-lucide="book-open" stroke-width="1.5"></i>
+                </div>
+                <div class="btn-content">
+                    <span class="btn-title">Libros que estoy leyendo</span>
+                    <span class="btn-subtitle">Notas cortas + aprendizajes aplicables.</span>
+                </div>
+                <div class="btn-arrow"><i data-lucide="chevron-right" size="18"></i></div>
+            </button>
+
+        </section>
+
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Mariana Flores · RAIIZ Sana™</p>
+            <div class="footer-links">
+                <a href="#">Aviso de privacidad</a>
+                <a href="#">Términos</a>
+            </div>
+            <p class="disclaimer">Contenido educativo. No sustituye atención médica.</p>
+            <button class="back-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">Volver arriba ↑</button>
+        </footer>
+
+    </main>
+
+    <!-- Modals -->
+
+    <!-- Modal 1: Recetas -->
+    <div id="modal-recetas" class="modal-overlay" onclick="closeModal(event, this)">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <button class="modal-close" onclick="closeModalDirect('modal-recetas')">×</button>
+            <div class="modal-header">
+                <h3 class="modal-title">PDF gratis: 100 Recetas Fit</h3>
+            </div>
+            <div class="modal-body">
+                <ul>
+                    <li>Desayunos, comidas, cenas y snacks</li>
+                    <li>Opciones rápidas (10–15 min)</li>
+                    <li>Lista de súper incluida</li>
+                </ul>
+                <form onsubmit="handleSubmit(event, 'recetas')">
+                    <div class="form-group">
+                        <input type="email" placeholder="Tu correo electrónico" class="input-field" required>
+                        <label class="checkbox-label">
+                            <input type="checkbox" required>
+                            Acepto recibir correos con tips (puedo darme de baja)
+                        </label>
+                    </div>
+                    <button type="submit" class="submit-btn">Enviármelo</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 2: Rutina -->
+    <div id="modal-rutina" class="modal-overlay" onclick="closeModal(event, this)">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <button class="modal-close" onclick="closeModalDirect('modal-rutina')">×</button>
+            <div class="modal-header">
+                <h3 class="modal-title">Rutina quema grasa 7 días (gratis)</h3>
+            </div>
+            <div class="modal-body">
+                <ul>
+                    <li>Entrenos cortos y claros</li>
+                    <li>Ideal para retomar constancia</li>
+                    <li>Sin equipo (o con mancuernas opcional)</li>
+                </ul>
+                <form onsubmit="handleSubmit(event, 'rutina')">
+                    <div class="form-group">
+                        <input type="email" placeholder="Tu correo electrónico" class="input-field" required>
+                    </div>
+                    <button type="submit" class="submit-btn">Quiero mi rutina</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Full Screen Sections -->
+
+    <!-- Section: Consulta 1:1 -->
+    <div id="section-consulta" class="full-section">
+        <div class="section-header">
+            <button class="back-btn" onclick="closeSection('section-consulta')">← Volver</button>
+            <h2 class="hero-name">Consulta 1:1</h2>
+            <p class="hero-subtitle">Nutrición simple + hábitos + vida activa</p>
+        </div>
+        <div class="section-content">
+            <div class="info-card">
+                <h4>Qué trabajamos</h4>
+                <p>Aprenderás a estructurar tus comidas, ajustar tu proteína y entrenar con propósito. Sin dietas
+                    extremas, enfocado en recomposición corporal.</p>
+            </div>
+
+            <div class="info-card" style="background-color: rgba(124, 133, 104, 0.1);"> <!-- Sage tint -->
+                <h4>Para quién es</h4>
+                <p>Mujeres activas (o que quieren serlo) que buscan constancia, mejorar su relación con la comida y ver
+                    cambios reales en su físico y energía.</p>
+            </div>
+
+            <div class="info-card">
+                <h4>Cómo es</h4>
+                <p>100% Online. Incluye plan nutricional personalizado, rutina de entrenamiento (casa o gym), y
+                    seguimiento semanal por WhatsApp.</p>
+            </div>
+
+            <div style="margin-top: var(--spacing-lg);">
+                <a href="https://wa.me/52XXXXXXXXXX" target="_blank" class="submit-btn"
+                    style="display: block; text-align: center; text-decoration: none;">Agendar por WhatsApp</a>
+                <a href="mailto:mariana@raizsana.com"
+                    style="display: block; text-align: center; margin-top: 16px; font-size: 14px; opacity: 0.7; text-decoration: underline;">Enviar
+                    correo</a>
+            </div>
+
+            <p class="disclaimer" style="margin-top: 32px; text-align: center;">Contenido educativo. No sustituye
+                atención médica.</p>
+        </div>
+    </div>
+
+    <!-- Section: Podcast -->
+    <div id="section-podcast" class="full-section">
+        <div class="section-header">
+            <button class="back-btn" onclick="closeSection('section-podcast')">← Volver</button>
+            <h2 class="hero-name">Podcast Recomendados</h2>
+            <p class="hero-subtitle">Episodios que sí suman</p>
+        </div>
+        <div class="section-content">
+            <div class="hero-pill"
+                style="display: inline-block; margin-bottom: 24px; background: var(--color-sage); color: white;">
+                Sugerencia Semanal</div>
+
+            <div class="cards-grid">
+                <!-- Card 1 -->
+                <div class="item-card">
+                    <img src="https://placehold.co/100/7C8568/FFFFFF?text=P1" class="item-cover" alt="Podcast Cover">
+                    <div class="item-info">
+                        <h4 class="item-title">Hábitos Atómicos</h4>
+                        <p class="item-desc">Cómo construir buenos hábitos y romper los malos. Imprescindible.</p>
+                        <a href="#" class="item-link">Escuchar en Spotify →</a>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="item-card">
+                    <img src="https://placehold.co/100/D6C8B7/1D1D1B?text=P2" class="item-cover" alt="Podcast Cover">
+                    <div class="item-info">
+                        <h4 class="item-title">Nutrición Real</h4>
+                        <p class="item-desc">Mitos sobre el ayuno y la proteína. Episodio revelador.</p>
+                        <a href="#" class="item-link">Escuchar en Spotify →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Section: Libros -->
+    <div id="section-libros" class="full-section">
+        <div class="section-header">
+            <button class="back-btn" onclick="closeSection('section-libros')">← Volver</button>
+            <h2 class="hero-name">Libros que estoy leyendo</h2>
+            <p class="hero-subtitle">Notas cortas + aprendizajes</p>
+        </div>
+        <div class="section-content">
+            <div class="cards-grid">
+                <!-- Book 1 -->
+                <div class="item-card">
+                    <img src="https://placehold.co/100/E6A8B3/1D1D1B?text=Book" class="item-cover" alt="Book Cover"
+                        style="aspect-ratio: 2/3;">
+                    <div class="item-info">
+                        <h4 class="item-title">El cuerpo lleva la cuenta</h4>
+                        <p class="item-desc">Entender cómo el estrés afecta nuestra salud física real.</p>
+                        <a href="#" class="item-link">Ver en Amazon →</a>
+                    </div>
+                </div>
+                <!-- Book 2 -->
+                <div class="item-card">
+                    <img src="https://placehold.co/100/BFC9D6/1D1D1B?text=Book" class="item-cover" alt="Book Cover"
+                        style="aspect-ratio: 2/3;">
+                    <div class="item-info">
+                        <h4 class="item-title">Mujeres que corren con lobos</h4>
+                        <p class="item-desc">Lectura densa pero transformadora sobre la psique femenina.</p>
+                        <a href="#" class="item-link">Ver en Amazon →</a>
+                    </div>
+                </div>
+            </div>
+            <p class="disclaimer" style="margin-top: 32px; text-align: center;">Algunos links pueden ser afiliados.</p>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
